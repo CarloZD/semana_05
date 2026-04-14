@@ -3,7 +3,7 @@ import morgan from 'morgan';
 import cors from 'cors';
 
 
-import empleadosRoutes from './routes/empleados.routes.js';
+import productosRoutes from './routes/productos.routes.js';
 
 
 const app = express();
@@ -14,8 +14,7 @@ app.use(morgan('dev'));
 app.use(express.json());
 
 
-app.use('/api', empleadosRoutes);
-
+app.use('/api', productosRoutes);
 
 app.listen(3000, () => {
     console.log('Servidor corriendo en http://localhost:3000');
